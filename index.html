@@ -1,49 +1,4 @@
-<!DOCTYPE html>
-<!--
-  R/Balangoda Vidyaloka Central College: single-page website
 
-  HOW TO PUBLISH (GitHub Pages)
-    Upload this file. The crest and tab icon are already stored inside it.
-    Put these pictures into the same folder of your repository.
-      site_logo_transparent.png   optional: only needed to change the crest
-      school-bg.jpg               hero background (wide photo, about 1920 x 1080)
-      campus.jpg                  gallery card 1
-      sports.jpg                  gallery card 2
-      prize_giving_ceremony.png   gallery card 3 and the featured event
-    Optional: application-form.pdf  (the "Download Application" button finds it automatically)
-
-  BEFORE PUBLISHING, search this file for:
-    947XXXXXXXX        WhatsApp number for the School Store (3 places)
-    your-school        Facebook page for the gallery (3 places)
-    your-alumni        Alumni Facebook group and Instagram (2 places)
-    YOUR_ACCESS_KEY    Web3Forms key for the contact form (free at https://web3forms.com)
-    LKR                Store prices (the ones here are examples)
-
-  STORE STOCK: set data-stock="available" or data-stock="out" on a product card.
--->
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>R/Balangoda Vidyaloka Central College</title>
-  <meta name="description" content="Official website of R/Balangoda Vidyaloka Central College, Balangoda, Sri Lanka. Admissions, academics, events, school store and past pupils.">
-  <meta name="theme-color" content="#1D1942">
-  <!-- Browser tab icon (stored inside this file) -->
-  <link rel="icon" type="image/png" href="data:image/png;base64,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">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&family=Noto+Serif+Sinhala:wght@600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
-
-  <script>
-    // Lets the CSS collapse the mobile menu only when JavaScript is running
-    document.documentElement.classList.add('js');
-
-    // If a photo is missing, remove it so the coloured panel behind it shows instead
-    document.addEventListener('error', (event) => {
-      if (event.target.matches?.('.media img')) event.target.remove();
-    }, true);
   </script>
 
   <style>
